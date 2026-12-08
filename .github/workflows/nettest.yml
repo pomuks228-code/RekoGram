@@ -1,0 +1,10 @@
+name: nettest
+on:
+  workflow_dispatch:
+jobs:
+  nettest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe tunnel
+        run: python3 tools/nettest.py
