@@ -1,0 +1,19 @@
+name: runnercheck
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-13, macos-14, macos-15, macos-26, macos-latest]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - name: System info
+        run: |
+          echo "runner=${{ matrix.runner }}"
+          sw_vers || true
+          xcodebuild -version || true
+      - name: Installed Xcodes
+        run: |
+          ls -1 /Applications | grep -i xcode || true
