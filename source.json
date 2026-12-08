@@ -1,0 +1,36 @@
+{
+  "name": "RekoGram",
+  "subtitle": "Приватный мессенджер",
+  "description": "RekoGram — приватный Telegram-сервер (Teamgram). Свой номер +777 …, галочка, премиум. Вход по коду 12345.",
+  "iconURL": "https://raw.githubusercontent.com/pomuks228-code/RekoGram/main/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/pomuks228-code/RekoGram/main/icon.png",
+  "website": "https://github.com/pomuks228-code/RekoGram",
+  "tintColor": "#1E64C8",
+  "featuredApps": [
+    "com.rekogram.app"
+  ],
+  "apps": [
+    {
+      "name": "RekoGram",
+      "bundleIdentifier": "com.rekogram.app",
+      "developerName": "RekoGram",
+      "subtitle": "Приватный Telegram",
+      "localizedDescription": "Клиент RekoGram для приватного сервера. Вход по номеру +777 … (до 8 цифр) и коду 12345.",
+      "iconURL": "https://raw.githubusercontent.com/pomuks228-code/RekoGram/main/icon.png",
+      "tintColor": "#1E64C8",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/pomuks228-code/RekoGram/releases/download/v1.0.0/RekoGram.ipa",
+          "size": 100000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {}
+    }
+  ],
+  "news": []
+}
