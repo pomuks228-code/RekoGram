@@ -1,0 +1,10 @@
+name: mcprobe
+on:
+  workflow_dispatch:
+jobs:
+  mcprobe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe tunnel with minecraft handshake
+        run: python3 tools/mcprobe.py
