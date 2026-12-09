@@ -1,10 +1,22 @@
 name: nettest
 on:
   workflow_dispatch:
+    inputs:
+      host:
+        description: Tunnel hostname
+        required: false
+        default: mcgraw-cavalier.tun.ply.gg
+      port:
+        description: Tunnel port
+        required: false
+        default: "9768"
 jobs:
   nettest:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Probe tunnel
+        env:
+          NETTEST_HOST: ${{ inputs.host }}
+          NETTEST_PORT: ${{ inputs.port }}
         run: python3 tools/nettest.py
