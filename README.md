@@ -15,6 +15,17 @@ https://raw.githubusercontent.com/pomuks228-code/RekoGram/main/source.json
 https://pomuks228-code.github.io/RekoGram/source.json
 ```
 
+## Установка в LiveContainer
+
+1. LiveContainer → **+** → **Install from URL**.
+2. Вставь прямую ссылку на IPA:
+   `https://github.com/pomuks228-code/RekoGram/releases/latest/download/RekoGram.ipa`
+3. Дождись установки, открой **RekoGram** внутри LiveContainer.
+4. Телефон вводи как `+77777777777` (или `+777` + до 8 цифр), код — `12345`.
+
+IPA не подписан — это нормально для LiveContainer: он подписывает приложение
+сам при установке (сертификатом, которым подписан сам LiveContainer).
+
 ## Вход
 
 - сервер: **RekoGram** (флаг 🇷🇺 Россия)
