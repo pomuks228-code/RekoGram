@@ -1,0 +1,15 @@
+name: xcheck
+on:
+  workflow_dispatch:
+jobs:
+  x:
+    runs-on: macos-26
+    steps:
+      - name: Xcode info
+        run: |
+          sw_vers
+          xcodebuild -version
+          echo "--- installed Xcodes ---"
+          ls -1 /Applications | grep -i xcode || true
+          echo "--- disk ---"
+          df -h /
